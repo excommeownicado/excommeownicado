@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi! I have ADHD and I love cats!!!
+
+I'm a self-taught developer interested in projects that are fun to build and use
+
+Currently exploring:
+* Linux
+* Desktop companions
+* CSS ricing
 
 <!--
 **excommeownicado/excommeownicado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
